@@ -52,7 +52,7 @@ Se realizo la comunicacion serial desde arduino a Matlab cumpliendo con el requi
 IV.	Conclusiones 
 Se logro complir con los requerimientos de la interfaz con la interaccion de los botones aunque se encontraron algunos percances con la transmision de datos ya que al comunicar arduino a matlab se logra conectarse mediante el protocólo RS232 pero no lo identifica teniendo estos problemas se realiza la demostracion de los datos y demostrando los diferentes valores de cada sensor en el graficador de arduino, gracias a ello podemos identificar la importancia de implementar funciones que nos faciliten el proceso de la transmision de datos que logre recibir y enviar.
 
-Para el sensor de de temperatura cuenta con una resolucion de DE 10mV
+la comunicacion por medio del RS232 se res
 
 Las Telecomunicaciones siempre han merecido elogios y acortado distancias en el avance de los oficios que el hombre está desempeñando en la tierra y en el espacio. De manera sencilla, las telecomunicaciones son una forma de comunicación electrónica a distancia, que satisface las necesidades de enlace rápido que requiere el mundo para la solución de sus infinitos problemas y la entrega oportuna del conocimiento de la ciencia y sus novedades.
 

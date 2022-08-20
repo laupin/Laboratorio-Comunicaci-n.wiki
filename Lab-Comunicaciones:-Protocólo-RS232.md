@@ -1,9 +1,9 @@
 Grupo 
 
-Edgar Delgadillo
-Laura Pineda
-Juan Vargas 
-Sebastian Perez
+Edgar Delgadillo,
+Laura Pineda,
+Juan Vargas, 
+Sebastian Perez.
 
 Resumen - Para este informe, se realizó un programa donde se lograba configurar la la comunicación entre un sistema embebido y un computador por RS232 donde se interactuaba dando click a la pantalla del computador y este fuera capaz de permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado. En uno de los botones se tiene el ajuste personalizado y debe actualizar las 3 variables de una vez.
 

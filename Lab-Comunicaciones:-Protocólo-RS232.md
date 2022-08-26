@@ -1,11 +1,11 @@
-*Grupo > 
+Grupo  
 
 Edgar Delgadillo,>
 Laura Pineda,
 Juan Vargas, 
-Sebastian Perez.
+Sebastián Pérez.
 ***
-Resumen - Para este informe, se realizó un programa donde se lograba configurar la la comunicación entre un sistema embebido y un computador por RS232 donde se interactuaba dando click a la pantalla del computador y este fuera capaz de permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado. En uno de los botones se tiene el ajuste personalizado y debe actualizar las 3 variables de una vez.
+Resumen - Para este informe, se realizó un programa donde se lograba configurar la la comunicación entre un sistema embebido y un computador por RS232 donde se interactuaba dando clic a la pantalla del computador y este fuera capaz de permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado. En uno de los botones se tiene el ajuste personalizado y debe actualizar las 3 variables de una vez.
 
 Palabras clave -Sensor, Comunicación, transmisión de datos,  Portátil  y procesamiento de información.
 
@@ -68,6 +68,7 @@ Se parametrizo el sensor Sharp se hace la lectura del voltaje y se multiplica po
 Fig.[2]. Diagrama de comunicación
 
 Se realizo la comunicación serial desde Arduino a Matlab cumpliendo con el requisito de de los tres botones en la interfaz serial cuando se interacciona con cada botón debe mostrar el valor de los datos a comunicar, y por ultimo se añadió un botón para la apertura de los datos y otro botón para el cierre de transmisión de datos, como lo veremos en la siguiente foto:
+
 
 
 

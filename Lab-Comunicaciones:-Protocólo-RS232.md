@@ -1,6 +1,6 @@
-Grupo 
+*Grupo > 
 
-Edgar Delgadillo,
+Edgar Delgadillo,>
 Laura Pineda,
 Juan Vargas, 
 Sebastian Perez.

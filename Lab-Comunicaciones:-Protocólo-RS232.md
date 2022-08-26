@@ -4,7 +4,7 @@ Edgar Delgadillo,
 Laura Pineda,
 Juan Vargas, 
 Sebastian Perez.
-
+***
 Resumen - Para este informe, se realizó un programa donde se lograba configurar la la comunicación entre un sistema embebido y un computador por RS232 donde se interactuaba dando click a la pantalla del computador y este fuera capaz de permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado. En uno de los botones se tiene el ajuste personalizado y debe actualizar las 3 variables de una vez.
 
 Palabras clave -Sensor, Comunicación, transmisión de datos,  Portátil  y procesamiento de información.
@@ -12,16 +12,19 @@ Abstract  - For this report, a program was developed to configure the communicat
 
 Keywords -Sensor, Communication, data transmission, Portable and information processing.
 
+***
 I.	INTRODUCCIÓN 
 Se presentan en diversos protocolos de comunicación por ejemplo, existen muchos protocolos al establecer una conexión a internet y según el tipo que    
 se necesite establecer, dichos protocolos van a variar. Además, la comunicación a internet no es el único tipo de comunicación cuando hablamos de transmisión de datos e intercambio de mensajes en redes. En todos los casos, los protocolos de red definen las características de la conexión.
 A diario usamos los diferentes tipos de protocolos de comunicación para la transmisión de datos, desde enviar un correo hasta escuchar música online.
 
+***
 II. 	Objetivos
 Desarrollar un protocolo que permita la comunicación entre dos sistemas para intercambiar datos de manera ordenada entre un computador y un sistema embebido.
 Analizar cada línea de código y cumplir con el protocolo RS232.
 Determinar la interfaz correcta para enviar y recibir la transmisión de datos
 
+***
  III. 	Marco Teórico
 Dentro del concepto de telecomunicaciones podemos hallar hoy en día numerosas desde la radio, televisión, telefonía,  hasta la radionavegación, GPS y telemetría.[3]
 Hablemos de los sistemas dotados:
@@ -41,6 +44,7 @@ Fig.[1] Comunicación Fuente: www.concepto.de/canal-de-comunicacion
 
 Este diagrama muestra la conexión entre un DTE RS232 (ordenador) y un DCE RS232 (módem). En el ejemplo, el DTE envía datos binarios "11011101" al DCE y el DCE transmite la secuencia binaria "11010101" al dispositivo DTE. RS232 define los estándares eléctricos, los modos operativos, los niveles de voltaje comunes y la cantidad de bits que se transfieren entre un DTE y un DCE.[3]
 
+***
 VI. 	Procedimiento y Materiales 
 Para la Práctica se utilizaron los siguientes materiales:
 
@@ -53,6 +57,7 @@ Fig.[2]. Ejercicio Fuente: Guía
 
 El protocolo debe permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado (B1, B2, B3 y B4). Cuando se seleccione el botón B4, se debe actualizar las tres variables continuamente. Para acceder a los botones, es necesario desarrollar una interfaz gráfica en Python que permita hacer la selección y visualización de cada una de las variables de acuerdo a su correspondiente botón. Los sensores deben ser análogos y de elección de grupo de trabajo. En el mismo sentido, el sistema embebido debe ser seleccionado de acuerdo al criterio de diseño de los proponentes.
 
+***
 Análisis y Resultados
 Mediante el protocolo de comunicación RS232 se realiza la transferencia de datos de los sensores; de temperatura, ángulo y posición, enviando de esta forma los datos leídos por Arduino a una interfaz grafica en Matlab utilizando el puerto serial para tal comunicación.
 Se parametrizo el sensor Sharp se hace la lectura del voltaje y se multiplica por el numero de bits que maneja el adc del Arduino, en seguida se configura la caracterización del potenciómetro para la visualización del valor del ángulo mediante la ecuación para su correcto funcionamiento multiplicando el valor que nos entrega la salida del potenciómetro por cien y se divide por el numero de bits que maneja el adc del Arduino. Se realiza el diagrama de tal forma que se logre a hacer las comunicaciones propuestas en la guía:

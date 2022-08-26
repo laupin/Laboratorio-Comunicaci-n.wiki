@@ -8,6 +8,7 @@ Sebastian Perez.
 Resumen - Para este informe, se realizó un programa donde se lograba configurar la la comunicación entre un sistema embebido y un computador por RS232 donde se interactuaba dando click a la pantalla del computador y este fuera capaz de permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado. En uno de los botones se tiene el ajuste personalizado y debe actualizar las 3 variables de una vez.
 
 Palabras clave -Sensor, Comunicación, transmisión de datos,  Portátil  y procesamiento de información.
+
 Abstract  - For this report, a program was developed to configure the communication between an embedded system and a computer via RS232 where the user could interact by clicking on the computer screen and the computer was able to allow the continuous reading of the value of the variable according to the selected button. One of the buttons has the custom setting and should update all 3 variables at once.
 
 Keywords -Sensor, Communication, data transmission, Portable and information processing.

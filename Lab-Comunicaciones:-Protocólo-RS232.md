@@ -36,6 +36,7 @@ El modelo OSI (Open System Interconnection) organiza conceptualmente a las famil
 La especificación formal del protocolo RS232 lo define como una interfaz de transmisión de datos binarios en serie entre el equipo DTE y el equipo DCE. Un DTE o equipo de terminal de datos, como un ordenador, se encuentra en un extremo de la conexión serie RS232. El equipo de comunicación de datos (DCE), como un módem, se encuentra en el otro extremo de la conexión. 
 
 ![](https://www.serial-port-monitor.org/images/upload/articles/products/spm/rs232/1.jpg)
+
 Fig.[1] Comunicación Fuente: www.concepto.de/canal-de-comunicacion
 
 Este diagrama muestra la conexión entre un DTE RS232 (ordenador) y un DCE RS232 (módem). En el ejemplo, el DTE envía datos binarios "11011101" al DCE y el DCE transmite la secuencia binaria "11010101" al dispositivo DTE. RS232 define los estándares eléctricos, los modos operativos, los niveles de voltaje comunes y la cantidad de bits que se transfieren entre un DTE y un DCE.[3]
@@ -43,9 +44,10 @@ Este diagrama muestra la conexión entre un DTE RS232 (ordenador) y un DCE RS232
 VI. 	Procedimiento y Materiales 
 Para la Práctica se utilizaron los siguientes materiales:
 
-El grupo de trabajo debe desarrollar un protocolo que permita la comunicación entre un sistema embebido y un computador por RS232. De acuerdo a lo ilustrado en la figura 2.
+El grupo de trabajo debe desarrollar un protocolo que permita la comunicación entre un sistema embebido y un computador por RS232. De acuerdo a lo ilustrado en la figura.
 ![image](https://user-images.githubusercontent.com/111610135/185704119-a3fa4eae-dd38-4675-9b16-2457192d9394.png)
 
+Fig.[2]. Ejercicio Fuente: Guía
 1. La manifestación del museo fue gracias a la empresa llamada Telecom una empresa estatal colombiana de [telecomunicaciones](https://es.wikipedia.org/wiki/Telecomunicaci%C3%B3n) creada en [1947](https://es.wikipedia.org/wiki/1947) como consecuencia de la nacionalización de la telecomunicación.
 
 El protocolo debe permitir la lectura continua del valor de la variable de acuerdo al botón seleccionado (B1, B2, B3 y B4). Cuando se seleccione el botón B4, se debe actualizar las tres variables continuamente. Para acceder a los botones, es necesario desarrollar una interfaz gráfica en Python que permita hacer la selección y visualización de cada una de las variables de acuerdo a su correspondiente botón. Los sensores deben ser análogos y de elección de grupo de trabajo. En el mismo sentido, el sistema embebido debe ser seleccionado de acuerdo al criterio de diseño de los proponentes.

@@ -13,7 +13,8 @@ Abstract  - For this report, a program was developed to configure the communicat
 Keywords -Sensor, Communication, data transmission, Portable and information processing.
 
 I.	INTRODUCCIÓN 
-Se presentan en diversos protocolos de comunicación por ejemplo, existen muchos protocolos al establecer una conexión a internet y según el tipo que se necesite establecer, dichos protocolos van a variar. Además, la comunicación a internet no es el único tipo de comunicación cuando hablamos de transmisión de datos e intercambio de mensajes en redes. En todos los casos, los protocolos de red definen las características de la conexión.
+Se presentan en diversos protocolos de comunicación por ejemplo, existen muchos protocolos al establecer una conexión a internet y según el tipo que    
+se necesite establecer, dichos protocolos van a variar. Además, la comunicación a internet no es el único tipo de comunicación cuando hablamos de transmisión de datos e intercambio de mensajes en redes. En todos los casos, los protocolos de red definen las características de la conexión.
 A diario usamos los diferentes tipos de protocolos de comunicación para la transmisión de datos, desde enviar un correo hasta escuchar música online.
 
 II. 	Objetivos
@@ -24,7 +25,9 @@ Determinar la interfaz correcta para enviar y recibir la transmisión de datos
 
 Dentro del concepto de telecomunicaciones podemos hallar hoy en día numerosas [tecnologías](https://concepto.de/tecnologia/), desde la radio, televisión, telefonía, [redes informáticas](https://concepto.de/redes-informaticas/) e [Internet](https://concepto.de/internet/), hasta la radionavegación, GPS y telemetría.[3]
 Hablemos de los sistemas dotados:
-Un emisor. Que codifica y transmite la señal mediante distintos medios o [canales](https://concepto.de/canal-de-comunicacion/).
+Un emisor. Que codifica y transmite la señal mediante distintos medios o [canales]
+(https://concepto.de/canal-de-comunicacion/).
+Fig[1] Comunicación Fuente: www.concepto.de/canal-de-comunicacion
 Uno o más receptores. Que reciben y decodifican la señal, pudiendo a su vez (o no) servir de emisores.
 Repetidores, enrutadores y conmutadores. Son aparatos diseñados para intensificar, modificar, canalizar o repetir la señal enviada por el emisor.
 
@@ -36,6 +39,7 @@ El modelo OSI (Open System Interconnection) organiza conceptualmente a las famil
 La especificación formal del protocolo RS232 lo define como una interfaz de transmisión de datos binarios en serie entre el equipo DTE y el equipo DCE. Un DTE o equipo de terminal de datos, como un ordenador, se encuentra en un extremo de la conexión serie RS232. El equipo de comunicación de datos (DCE), como un módem, se encuentra en el otro extremo de la conexión. 
 
 ![](https://www.serial-port-monitor.org/images/upload/articles/products/spm/rs232/1.jpg)
+Fig[2]
 
 Este diagrama muestra la conexión entre un DTE RS232 (ordenador) y un DCE RS232 (módem). En el ejemplo, el DTE envía datos binarios "11011101" al DCE y el DCE transmite la secuencia binaria "11010101" al dispositivo DTE. RS232 define los estándares eléctricos, los modos operativos, los niveles de voltaje comunes y la cantidad de bits que se transfieren entre un DTE y un DCE.[3]
 VI. 	Procedimiento y Materiales 
@@ -56,6 +60,8 @@ Se realizo la comunicacion serial desde arduino a Matlab cumpliendo con el requi
 
 
 
+***
+
 IV.	Conclusiones 
 Se logro complir con los requerimientos de la interfaz con la interaccion de los botones aunque se encontraron algunos percances con la transmision de datos ya que al comunicar arduino a matlab se logra conectarse mediante el protocólo RS232 pero no lo identifica teniendo estos problemas se realiza la demostracion de los datos y demostrando los diferentes valores de cada sensor en el graficador de arduino, gracias a ello podemos identificar la importancia de implementar funciones que nos faciliten el proceso de la transmision de datos que logre recibir y enviar.
 
@@ -63,3 +69,5 @@ la comunicacion por medio del RS232 se res
 
 Las Telecomunicaciones siempre han merecido elogios y acortado distancias en el avance de los oficios que el hombre está desempeñando en la tierra y en el espacio. De manera sencilla, las telecomunicaciones son una forma de comunicación electrónica a distancia, que satisface las necesidades de enlace rápido que requiere el mundo para la solución de sus infinitos problemas y la entrega oportuna del conocimiento de la ciencia y sus novedades.
 
+
+***

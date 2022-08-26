@@ -45,6 +45,7 @@ VI. 	Procedimiento y Materiales
 Para la Práctica se utilizaron los siguientes materiales:
 
 El grupo de trabajo debe desarrollar un protocolo que permita la comunicación entre un sistema embebido y un computador por RS232. De acuerdo a lo ilustrado en la figura.
+
 ![image](https://user-images.githubusercontent.com/111610135/185704119-a3fa4eae-dd38-4675-9b16-2457192d9394.png)
 
 Fig.[2]. Ejercicio Fuente: Guía

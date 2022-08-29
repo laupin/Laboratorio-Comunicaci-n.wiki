@@ -67,6 +67,7 @@ Fig.[3]. Montaje real
 
 Mediante el protocolo de comunicación RS232 se realiza la transferencia de datos de los sensores; de temperatura, ángulo y posición, enviando de esta forma los datos leídos por Arduino a una interfaz grafica en Matlab utilizando el puerto serial para tal comunicación.
 Se parametrizo el sensor Sharp se hace la lectura del voltaje y se multiplica por el numero de bits que maneja el adc del Arduino, en seguida se configura la caracterización del potenciómetro para la visualización del valor del ángulo mediante la ecuación para su correcto funcionamiento multiplicando el valor que nos entrega la salida del potenciómetro por cien y se divide por el numero de bits que maneja el adc del Arduino. Se realiza el diagrama de tal forma que se logre a hacer las comunicaciones propuestas en la guía:
+Programación y Gui Implementada: git@github.com:laupin/Laboratorio-Comunicaci-n.git
  
 
 ![WhatsApp Image 2022-08-18 at 8 59 52 PM](https://user-images.githubusercontent.com/111610135/186963686-6392af89-6be5-4372-8682-778222f5d0c0.jpeg)
